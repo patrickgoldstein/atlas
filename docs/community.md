@@ -15,7 +15,7 @@ Initially use GitHub issues and pull requests with a small group of contributors
 Review a specific immutable revision, not merely a title. Required dimensions:
 - Technical and professional accuracy, including credible sources and horizon labels.
 - Curriculum and pedagogical accuracy, including a meaningful explanation of why.
-- Creative quality and completion of the inspiration loop.
+- Creative quality and completion of the inspiration loop; guided stories must return to familiar school material without requiring career choices or implying a student should commit to a path. Review emotional pacing, non-pressuring language and optional exploration after the ending.
 - Human impact, respectful representation and realistic limitations.
 - Child safety, accessibility, licensing and attribution.
 

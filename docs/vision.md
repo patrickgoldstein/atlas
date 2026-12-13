@@ -22,6 +22,7 @@ Give young people a reason to persevere in learning by revealing the extraordina
 10. Universal access: core inspiration should be free.
 11. Responsible engagement: earn attention without exploiting it; no addictive mechanics, behavioral advertising to children or sale of student data.
 12. Sustainable stewardship: transparent finances, bounded spending and community accountability.
+13. Exploration without obligation: expand imagination without accelerating the pressure to decide a future. No categorization, career commitments, aptitude judgments or progress scores toward a profession.
 
 Students may be motivated by art, curiosity, craftsmanship, adventure, financial independence or service. Atlas should reveal the human value of work without prescribing altruism or a particular career.
 
@@ -29,3 +30,7 @@ Students may be motivated by art, curiosity, craftsmanship, adventure, financial
 The next time a student encounters a difficult concept at school, they remember a meaningful possibility and have a reason to keep going. Success is not screen time or choosing a particular profession.
 
 Signature: **Your journey has already started.**
+
+Companion message: **You don't need to know where it ends.**
+
+Guide before offering choices; inspire before asking for preferences. Begin with the student's present education, not a future-self planning exercise.

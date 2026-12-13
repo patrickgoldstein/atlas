@@ -25,6 +25,20 @@ Proposed scenario: contributing to search-and-rescue aircraft and systems that h
 
 A simple optional diagram may show idealized flat-ground geometry; explicitly identify simplifications. Real systems also require calibration, position/orientation estimates, terrain and uncertainty handling. Avoid operational detail irrelevant to student inspiration. Source actual examples of civilian rescue technology and verify professional roles before publication.
 
+## Guided journey alternative: Geometry — build things that connect people
+Proposed five-beat storyboard, not yet sourced or certified: (1) a real bridge above a valley, such as the Millau Viaduct, creates awe; (2) show the people who imagined, engineered, manufactured and built it, and the people whose journeys it supports; (3) reveal geometry in the structure through a clear visual overlay; (4) transition to familiar shapes and angles in a school notebook; (5) close with “Your journey has already started. You don't need to know where it ends.” Verify the selected bridge, claims, asset rights and educational links before publication. Do not require a student to pick a role or answer a quiz during the narrative.
+
+## Proposed course-first launch slate
+| Course | Invitation |
+| --- | --- |
+| Algebra | Give machines the ability to make predictions. |
+| Geometry | Build things that connect people. |
+| Biology | Help people live healthier lives. |
+| History | Recover stories humanity nearly lost. |
+| English | Tell stories that change how people see the world. |
+
+These are creative briefs, not finished experiences. Include humanities from the outset. Each brief requires evidence, actual work and roles, human impact, a precise curriculum connection and a classroom return. Other ideas below remain in the backlog.
+
 ## Other proposed experiences
 - Restore human independence: assistive devices and rehabilitation; biology, geometry, physics.
 - Discover beyond Earth: telescope instrumentation; geometry, algebra, optics.

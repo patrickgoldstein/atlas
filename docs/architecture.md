@@ -17,6 +17,11 @@ Suggested experience fields: id, revision, title, hook, audience band, human imp
 
 Use trusted, allowlisted components rather than executing arbitrary contributor-supplied code. Review custom simulations as code. Keep unpublished or uncertified material separate from the student-facing published index. CI can validate schemas and links; human certification remains necessary.
 
+## Guided discovery delivery
+Use a static course catalog and versioned course-to-experience index mapping supported course IDs (and aliases) to reviewed, published story IDs. A deterministic curated default or simple rotation can select a story; no inference call is needed. Provide a certified general fallback and clearly label related rather than exact matches. Story scenes render in an authored sequence with accessible navigation, optional skip/back/exit and no required decisions. Related stories are explicit metadata or graph-derived links shown after the ending.
+
+Keep course selection and scene position in ephemeral client state for the MVP. No authentication, student profile database, persistent personalization, tracking identifier or collection of names, grades or career preferences. Avoid third-party trackers and minimize infrastructure logs; do not promise zero incidental network metadata. Any later persistence or analytics needs separate privacy review. The graph is a content model first; rendering a full graph is optional.
+
 ## Sustainability
 Keep core student exploration free. Serve pregenerated certified content, optimized media and client-side interactions; do not require paid inference per visit. AI-assisted content development can be offline and budgeted. No hosting provider or pricing decision yet.
 

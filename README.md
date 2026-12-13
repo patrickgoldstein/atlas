@@ -6,6 +6,8 @@ Atlas is a community-built imagination engine for middle and high school student
 
 Inspiration is the experience. Purpose is the motivation. Knowledge is the pathway. Human contribution is the destination. Community makes it possible.
 
+**You don't need to know where it ends.** Start with a familiar school subject, take a guided journey into real-world possibilities, and explore further only if curiosity leads you there. No student account or career decision required.
+
 ## Design documentation
 
 - [Founding vision and principles](docs/vision.md)
